@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dialogflow CX Messenger Demo</title>
+
+  <!-- Dialogflow Messenger Script and Default Theme -->
+  <link rel="stylesheet" href="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/themes/df-messenger-default.css">
+  <script src="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/df-messenger.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f0f2f5;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      text-align: center;
+      margin-top: 40px;
+      color: #333;
+    }
+    p {
+      text-align: center;
+      color: #666;
+    }
+
+    /* Messenger widget styling */
+    df-messenger {
+      z-index: 999;
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      --df-messenger-font-color: #000;
+      --df-messenger-font-family: Google Sans;
+      --df-messenger-chat-background: #f3f6fc;
+      --df-messenger-message-user-background: #d3e3fd;
+      --df-messenger-message-bot-background: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Dialogflow CX Messenger – W3Schools Demo</h1>
+  <p>Talk to your agent below 👇</p>
+
+  <!-- Messenger Component -->
+  <df-messenger
+    project-id="presidio-gold-cx-ccai"
+    agent-id="06eff99a-1349-49e4-81f3-235ba99f4c56"
+    language-code="en"
+    location="global"  <!-- ✅ Add location (e.g., us-central1 if that's your region) -->
+    max-query-length="-1">
+    <df-messenger-chat-bubble chat-title="Manoj_GT_Agent3"></df-messenger-chat-bubble>
+  </df-messenger>
+
+</body>
+</html>
